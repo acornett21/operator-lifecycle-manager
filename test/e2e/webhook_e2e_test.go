@@ -650,7 +650,7 @@ var _ = Describe("CSVs with a Webhook", Label("Webhooks"), func() {
 		}).Should(Equal(2))
 	})
 	When("Installed from a catalog Source", func() {
-		const csvName = "webhook-operator.v0.0.1"
+		const csvName = "webhook-operator.v0.0.4"
 		var cleanupCSV cleanupFunc
 		var cleanupCatSrc cleanupFunc
 		var cleanupSubscription cleanupFunc
@@ -679,7 +679,7 @@ var _ = Describe("CSVs with a Webhook", Label("Webhooks"), func() {
 				},
 				Spec: operatorsv1alpha1.CatalogSourceSpec{
 					SourceType: operatorsv1alpha1.SourceTypeGrpc,
-					Image:      catSrcImage + ":0.0.3",
+					Image:      catSrcImage + ":0.0.4",
 					GrpcPodConfig: &operatorsv1alpha1.GrpcPodConfig{
 						SecurityContextConfig: operatorsv1alpha1.Restricted,
 					},
